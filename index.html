@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f7f8fc">
+  <title>Actify - الأنشطة الطلابية</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="الصفحة الرئيسية">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" fill="none">
+          <path d="M16 5.5v21M5.5 16h21" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+          <path d="m8.5 8.5 15 15M23.5 8.5l-15 15" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" opacity=".7"/>
+        </svg>
+      </span>
+      <span>Actify</span>
+    </a>
+
+    <div class="header-actions">
+      <button class="icon-button" type="button" aria-label="الإشعارات">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9ZM10 21h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span class="notification-dot"></span>
+      </button>
+      <button class="profile-button" type="button" aria-label="حساب الطالب">ع</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero" aria-labelledby="page-title">
+      <div>
+        <p class="eyebrow">اكتشف فرصك الجديدة</p>
+        <h1 id="page-title">كل الأنشطة في مكان واحد</h1>
+      </div>
+      <label class="search-box">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <circle cx="11" cy="11" r="6.5" stroke="currentColor" stroke-width="1.8"/>
+          <path d="m16 16 4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+        </svg>
+        <input id="searchInput" type="search" placeholder="ابحث عن نشاط أو ورشة..." autocomplete="off">
+      </label>
+    </section>
+
+    <section class="filters" aria-label="تصفية الأنشطة">
+      <button class="filter-chip active" type="button" data-filter="all" aria-pressed="true">الكل</button>
+      <button class="filter-chip" type="button" data-filter="event" aria-pressed="false">إيفنتات</button>
+      <button class="filter-chip" type="button" data-filter="workshop" aria-pressed="false">ورش عمل</button>
+      <button class="filter-chip" type="button" data-filter="open" aria-pressed="false">تسجيل مفتوح</button>
+    </section>
+
+    <section class="activity-section" aria-label="الأنشطة المتاحة">
+      <div class="section-heading">
+        <h2>الأنشطة الحالية</h2>
+        <span id="activityCount" class="activity-count">5 أنشطة</span>
+      </div>
+
+      <div id="activityGrid" class="activity-grid">
+        <article class="activity-card" data-category="event open" data-title="ملتقى الابتكار الجامعي">
+          <div class="card-cover cover-purple">
+            <span class="category-badge">إيفنت</span>
+            <div class="cover-art art-orb" aria-hidden="true">
+              <span></span><span></span><span></span>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="card-title-row">
+              <h3>ملتقى الابتكار الجامعي</h3>
+              <span class="status">متاح للتسجيل</span>
+            </div>
+            <div class="card-meta">
+              <span>
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 3v3M17 3v3M4 9h16M5 5h14a1 1 0 0 1 1 1v14H4V6a1 1 0 0 1 1-1Z" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+                الأحد، 22 ديسمبر
+              </span>
+              <span>
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="10" r="2.5" stroke="currentColor" stroke-width="1.7"/></svg>
+                المسرح الرئيسي
+              </span>
+            </div>
+            <button class="details-button" type="button" aria-label="عرض تفاصيل ملتقى الابتكار الجامعي">عرض التفاصيل</button>
+          </div>
+        </article>
+
+        <article class="activity-card" data-category="workshop open" data-title="ورشة أساسيات الذكاء الاصطناعي">
+          <div class="card-cover cover-blue">
+            <span class="category-badge">ورشة عمل</span>
+            <div class="cover-art art-grid" aria-hidden="true">
+              <span></span><span></span><span></span><span></span>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="card-title-row">
+              <h3>أساسيات الذكاء الاصطناعي</h3>
+              <span class="status">متاح للتسجيل</span>
+            </div>
+            <div class="card-meta">
+              <span>
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 3v3M17 3v3M4 9h16M5 5h14a1 1 0 0 1 1 1v14H4V6a1 1 0 0 1 1-1Z" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+                الثلاثاء، 24 ديسمبر
+              </span>
+              <span>
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="10" r="2.5" stroke="currentColor" stroke-width="1.7"/></svg>
+                مختبر البرمجة
+              </span>
+            </div>
+            <button class="details-button" type="button" aria-label="عرض تفاصيل ورشة الذكاء الاصطناعي">عرض التفاصيل</button>
+          </div>
+        </article>
+
+        <article class="activity-card" data-category="event" data-title="مسابقة تصميم الهوية البصرية">
+          <div class="card-cover cover-orange">
+            <span class="category-badge">إيفنت</span>
+            <div class="cover-art art-shapes" aria-hidden="true">
+              <span></span><span></span><span></span>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="card-title-row">
+              <h3>مسابقة تصميم الهوية البصرية</h3>
+              <span class="status closed">اكتمل التسجيل</span>
+            </div>
+            <div class="card-meta">
+              <span>
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 3v3M17 3v3M4 9h16M5 5h14a1 1 0 0 1 1 1v14H4V6a1 1 0 0 1 1-1Z" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+                الخميس، 26 ديسمبر
+              </span>
+              <span>
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="10" r="2.5" stroke="currentColor" stroke-width="1.7"/></svg>
+                قاعة الفن
+              </span>
+            </div>
+            <button class="details-button" type="button" aria-label="عرض تفاصيل مسابقة الهوية البصرية">عرض التفاصيل</button>
+          </div>
+        </article>
+
+        <article class="activity-card" data-category="workshop open" data-title="ورشة التصوير والإنتاج الرقمي">
+          <div class="card-cover cover-green">
+            <span class="category-badge">ورشة عمل</span>
+            <div class="cover-art art-camera" aria-hidden="true">
+              <span class="camera-body"></span><span class="camera-lens"></span>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="card-title-row">
+              <h3>التصوير والإنتاج الرقمي</h3>
+              <span class="status">متاح للتسجيل</span>
+            </div>
+            <div class="card-meta">
+              <span>
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 3v3M17 3v3M4 9h16M5 5h14a1 1 0 0 1 1 1v14H4V6a1 1 0 0 1 1-1Z" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+                السبت، 28 ديسمبر
+              </span>
+              <span>
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="10" r="2.5" stroke="currentColor" stroke-width="1.7"/></svg>
+                استوديو الإعلام
+              </span>
+            </div>
+            <button class="details-button" type="button" aria-label="عرض تفاصيل ورشة التصوير">عرض التفاصيل</button>
+          </div>
+        </article>
+
+        <article class="activity-card" data-category="event open" data-title="حفل التخرج الطلابي">
+          <div class="card-cover cover-pink">
+            <span class="category-badge">إيفنت</span>
+            <div class="cover-art art-celebrate" aria-hidden="true">
+              <span></span><span></span><span></span><span></span>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="card-title-row">
+              <h3>حفل التخرج الطلابي</h3>
+              <span class="status">متاح للتسجيل</span>
+            </div>
+            <div class="card-meta">
+              <span>
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 3v3M17 3v3M4 9h16M5 5h14a1 1 0 0 1 1 1v14H4V6a1 1 0 0 1 1-1Z" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+                الأربعاء، 1 يناير
+              </span>
+              <span>
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="10" r="2.5" stroke="currentColor" stroke-width="1.7"/></svg>
+                الملاعب المكشوفة
+              </span>
+            </div>
+            <button class="details-button" type="button" aria-label="عرض تفاصيل حفل التخرج">عرض التفاصيل</button>
+          </div>
+        </article>
+      </div>
+
+      <div id="emptyState" class="empty-state" hidden>
+        <div class="empty-icon" aria-hidden="true">⌕</div>
+        <h3>ما لقيناش أنشطة مطابقة</h3>
+        <p>جرّب كلمة بحث أو تصنيف مختلف.</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
